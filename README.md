@@ -105,6 +105,7 @@ The goal of this repo is to:
 | [0673-number-of-longest-increasing-subsequence](https://github.com/RudyMontoo/JAVA/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/RudyMontoo/JAVA/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0733-flood-fill](https://github.com/RudyMontoo/JAVA/tree/master/0733-flood-fill) |
+| [0735-asteroid-collision](https://github.com/RudyMontoo/JAVA/tree/master/0735-asteroid-collision) |
 | [0778-swim-in-rising-water](https://github.com/RudyMontoo/JAVA/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/RudyMontoo/JAVA/tree/master/0827-making-a-large-island) |
 | [0860-lemonade-change](https://github.com/RudyMontoo/JAVA/tree/master/0860-lemonade-change) |
@@ -235,6 +236,7 @@ The goal of this repo is to:
 | [0496-next-greater-element-i](https://github.com/RudyMontoo/JAVA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/RudyMontoo/JAVA/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/RudyMontoo/JAVA/tree/master/0678-valid-parenthesis-string) |
+| [0735-asteroid-collision](https://github.com/RudyMontoo/JAVA/tree/master/0735-asteroid-collision) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RudyMontoo/JAVA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/RudyMontoo/JAVA/tree/master/1021-remove-outermost-parentheses) |
@@ -521,6 +523,7 @@ The goal of this repo is to:
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/RudyMontoo/JAVA/tree/master/0735-asteroid-collision) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/RudyMontoo/JAVA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/RudyMontoo/JAVA/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/RudyMontoo/JAVA/tree/master/3838-weighted-word-mapping) |
