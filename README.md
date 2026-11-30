@@ -109,6 +109,7 @@ The goal of this repo is to:
 | [0778-swim-in-rising-water](https://github.com/RudyMontoo/JAVA/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/RudyMontoo/JAVA/tree/master/0827-making-a-large-island) |
 | [0860-lemonade-change](https://github.com/RudyMontoo/JAVA/tree/master/0860-lemonade-change) |
+| [0907-sum-of-subarray-minimums](https://github.com/RudyMontoo/JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [0994-rotting-oranges](https://github.com/RudyMontoo/JAVA/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/RudyMontoo/JAVA/tree/master/1020-number-of-enclaves) |
@@ -237,6 +238,7 @@ The goal of this repo is to:
 | [0503-next-greater-element-ii](https://github.com/RudyMontoo/JAVA/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/RudyMontoo/JAVA/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/RudyMontoo/JAVA/tree/master/0735-asteroid-collision) |
+| [0907-sum-of-subarray-minimums](https://github.com/RudyMontoo/JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RudyMontoo/JAVA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/RudyMontoo/JAVA/tree/master/1021-remove-outermost-parentheses) |
@@ -436,6 +438,7 @@ The goal of this repo is to:
 | [0678-valid-parenthesis-string](https://github.com/RudyMontoo/JAVA/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/RudyMontoo/JAVA/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/RudyMontoo/JAVA/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0907-sum-of-subarray-minimums](https://github.com/RudyMontoo/JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [1043-partition-array-for-maximum-sum](https://github.com/RudyMontoo/JAVA/tree/master/1043-partition-array-for-maximum-sum) |
 | [1048-longest-string-chain](https://github.com/RudyMontoo/JAVA/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/RudyMontoo/JAVA/tree/master/1092-shortest-common-supersequence) |
@@ -786,6 +789,7 @@ The goal of this repo is to:
 | ------- |
 | [0496-next-greater-element-i](https://github.com/RudyMontoo/JAVA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/RudyMontoo/JAVA/tree/master/0503-next-greater-element-ii) |
+| [0907-sum-of-subarray-minimums](https://github.com/RudyMontoo/JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Iterator
 |  |
