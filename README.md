@@ -233,6 +233,7 @@ The goal of this repo is to:
 | [0094-binary-tree-inorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/RudyMontoo/JAVA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0155-min-stack](https://github.com/RudyMontoo/JAVA/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/RudyMontoo/JAVA/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/RudyMontoo/JAVA/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/RudyMontoo/JAVA/tree/master/0234-palindrome-linked-list) |
@@ -774,6 +775,7 @@ The goal of this repo is to:
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/RudyMontoo/JAVA/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/RudyMontoo/JAVA/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/RudyMontoo/JAVA/tree/master/0225-implement-stack-using-queues) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/RudyMontoo/JAVA/tree/master/0297-serialize-and-deserialize-binary-tree) |
