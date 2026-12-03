@@ -61,6 +61,7 @@ The goal of this repo is to:
 | [0037-sudoku-solver](https://github.com/RudyMontoo/JAVA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/RudyMontoo/JAVA/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/RudyMontoo/JAVA/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/RudyMontoo/JAVA/tree/master/0042-trapping-rain-water) |
 | [0051-n-queens](https://github.com/RudyMontoo/JAVA/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/RudyMontoo/JAVA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/RudyMontoo/JAVA/tree/master/0056-merge-intervals) |
@@ -231,6 +232,7 @@ The goal of this repo is to:
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/RudyMontoo/JAVA/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/RudyMontoo/JAVA/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/RudyMontoo/JAVA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/0144-binary-tree-preorder-traversal) |
@@ -265,6 +267,7 @@ The goal of this repo is to:
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/RudyMontoo/JAVA/tree/master/0005-longest-palindromic-substring) |
+| [0042-trapping-rain-water](https://github.com/RudyMontoo/JAVA/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/RudyMontoo/JAVA/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/RudyMontoo/JAVA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/RudyMontoo/JAVA/tree/master/0142-linked-list-cycle-ii) |
@@ -411,6 +414,7 @@ The goal of this repo is to:
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/RudyMontoo/JAVA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/RudyMontoo/JAVA/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/RudyMontoo/JAVA/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/RudyMontoo/JAVA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/RudyMontoo/JAVA/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/RudyMontoo/JAVA/tree/master/0063-unique-paths-ii) |
@@ -797,6 +801,7 @@ The goal of this repo is to:
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/RudyMontoo/JAVA/tree/master/0042-trapping-rain-water) |
 | [0402-remove-k-digits](https://github.com/RudyMontoo/JAVA/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/RudyMontoo/JAVA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/RudyMontoo/JAVA/tree/master/0503-next-greater-element-ii) |
