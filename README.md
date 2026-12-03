@@ -245,6 +245,7 @@ The goal of this repo is to:
 | [0503-next-greater-element-ii](https://github.com/RudyMontoo/JAVA/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/RudyMontoo/JAVA/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/RudyMontoo/JAVA/tree/master/0735-asteroid-collision) |
+| [0901-online-stock-span](https://github.com/RudyMontoo/JAVA/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/RudyMontoo/JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/RudyMontoo/JAVA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -786,6 +787,7 @@ The goal of this repo is to:
 | [0173-binary-search-tree-iterator](https://github.com/RudyMontoo/JAVA/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/RudyMontoo/JAVA/tree/master/0225-implement-stack-using-queues) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/RudyMontoo/JAVA/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0901-online-stock-span](https://github.com/RudyMontoo/JAVA/tree/master/0901-online-stock-span) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -805,6 +807,7 @@ The goal of this repo is to:
 | [0402-remove-k-digits](https://github.com/RudyMontoo/JAVA/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/RudyMontoo/JAVA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/RudyMontoo/JAVA/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/RudyMontoo/JAVA/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/RudyMontoo/JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2104-sum-of-subarray-ranges](https://github.com/RudyMontoo/JAVA/tree/master/2104-sum-of-subarray-ranges) |
@@ -917,4 +920,8 @@ The goal of this repo is to:
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/RudyMontoo/JAVA/tree/master/0239-sliding-window-maximum) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/RudyMontoo/JAVA/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
