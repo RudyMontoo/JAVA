@@ -111,6 +111,7 @@ The goal of this repo is to:
 | [0778-swim-in-rising-water](https://github.com/RudyMontoo/JAVA/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/RudyMontoo/JAVA/tree/master/0827-making-a-large-island) |
 | [0860-lemonade-change](https://github.com/RudyMontoo/JAVA/tree/master/0860-lemonade-change) |
+| [0904-fruit-into-baskets](https://github.com/RudyMontoo/JAVA/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/RudyMontoo/JAVA/tree/master/0907-sum-of-subarray-minimums) |
 | [0994-rotting-oranges](https://github.com/RudyMontoo/JAVA/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/RudyMontoo/JAVA/tree/master/1004-max-consecutive-ones-iii) |
@@ -354,6 +355,7 @@ The goal of this repo is to:
 | [0496-next-greater-element-i](https://github.com/RudyMontoo/JAVA/tree/master/0496-next-greater-element-i) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RudyMontoo/JAVA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/RudyMontoo/JAVA/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0904-fruit-into-baskets](https://github.com/RudyMontoo/JAVA/tree/master/0904-fruit-into-baskets) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/RudyMontoo/JAVA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/RudyMontoo/JAVA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1048-longest-string-chain](https://github.com/RudyMontoo/JAVA/tree/master/1048-longest-string-chain) |
@@ -413,6 +415,7 @@ The goal of this repo is to:
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RudyMontoo/JAVA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0239-sliding-window-maximum](https://github.com/RudyMontoo/JAVA/tree/master/0239-sliding-window-maximum) |
+| [0904-fruit-into-baskets](https://github.com/RudyMontoo/JAVA/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/RudyMontoo/JAVA/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/RudyMontoo/JAVA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/RudyMontoo/JAVA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
