@@ -201,6 +201,7 @@ The goal of this repo is to:
 | [0020-valid-parentheses](https://github.com/RudyMontoo/JAVA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/RudyMontoo/JAVA/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/RudyMontoo/JAVA/tree/master/0072-edit-distance) |
+| [0076-minimum-window-substring](https://github.com/RudyMontoo/JAVA/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/RudyMontoo/JAVA/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/RudyMontoo/JAVA/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/RudyMontoo/JAVA/tree/master/0127-word-ladder) |
@@ -346,6 +347,7 @@ The goal of this repo is to:
 | [0013-roman-to-integer](https://github.com/RudyMontoo/JAVA/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RudyMontoo/JAVA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/RudyMontoo/JAVA/tree/master/0037-sudoku-solver) |
+| [0076-minimum-window-substring](https://github.com/RudyMontoo/JAVA/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/RudyMontoo/JAVA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/RudyMontoo/JAVA/tree/master/0127-word-ladder) |
@@ -418,6 +420,7 @@ The goal of this repo is to:
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/RudyMontoo/JAVA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/RudyMontoo/JAVA/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/RudyMontoo/JAVA/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/RudyMontoo/JAVA/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/RudyMontoo/JAVA/tree/master/0904-fruit-into-baskets) |
