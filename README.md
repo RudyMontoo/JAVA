@@ -241,6 +241,7 @@ The goal of this repo is to:
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/RudyMontoo/JAVA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/RudyMontoo/JAVA/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RudyMontoo/JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3794-reverse-string-prefix](https://github.com/RudyMontoo/JAVA/tree/master/3794-reverse-string-prefix) |
 | [3838-weighted-word-mapping](https://github.com/RudyMontoo/JAVA/tree/master/3838-weighted-word-mapping) |
 ## Stack
 |  |
@@ -295,6 +296,7 @@ The goal of this repo is to:
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/RudyMontoo/JAVA/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0876-middle-of-the-linked-list](https://github.com/RudyMontoo/JAVA/tree/master/0876-middle-of-the-linked-list) |
 | [1048-longest-string-chain](https://github.com/RudyMontoo/JAVA/tree/master/1048-longest-string-chain) |
+| [3794-reverse-string-prefix](https://github.com/RudyMontoo/JAVA/tree/master/3794-reverse-string-prefix) |
 ## Math
 |  |
 | ------- |
