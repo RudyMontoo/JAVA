@@ -985,4 +985,8 @@ The goal of this repo is to:
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/RudyMontoo/JAVA/tree/master/0278-first-bad-version) |
+## Database
+|  |
+| ------- |
+| [0627-swap-sex-of-employees](https://github.com/RudyMontoo/JAVA/tree/master/0627-swap-sex-of-employees) |
 <!---LeetCode Topics End-->
