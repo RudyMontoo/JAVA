@@ -988,6 +988,7 @@ The goal of this repo is to:
 ## Database
 |  |
 | ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/RudyMontoo/JAVA/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0627-swap-sex-of-employees](https://github.com/RudyMontoo/JAVA/tree/master/0627-swap-sex-of-employees) |
 | [1890-the-latest-login-in-2020](https://github.com/RudyMontoo/JAVA/tree/master/1890-the-latest-login-in-2020) |
 <!---LeetCode Topics End-->
