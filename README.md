@@ -989,4 +989,5 @@ The goal of this repo is to:
 |  |
 | ------- |
 | [0627-swap-sex-of-employees](https://github.com/RudyMontoo/JAVA/tree/master/0627-swap-sex-of-employees) |
+| [1890-the-latest-login-in-2020](https://github.com/RudyMontoo/JAVA/tree/master/1890-the-latest-login-in-2020) |
 <!---LeetCode Topics End-->
