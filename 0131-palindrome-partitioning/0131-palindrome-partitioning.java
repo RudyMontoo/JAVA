@@ -1,31 +1,31 @@
 class Solution {
     final List<List<String>> result=new ArrayList<>();
-    public List<List<String>> partition(String s) {
+    public List<List<String>> partition(String s){
         func(0,s,new ArrayList<>());
         return result;
     }
-    public  void func(int idx, String s, List<String> list){
-        if(idx==s.length()){
+    public void func(int start, String s, List<String> list){
+        if(start==s.length()){
             result.add(new ArrayList<>(list));
             return;
         }
-        for(int len = 1; len <= s.length() - idx; len++) {
+        for(int end = start; end < s.length(); end++) {
 
-    if(isPalin(idx, idx + len - 1, s)) {
+        if(isPalin(start, end, s)){
 
-        list.add(s.substring(idx, idx + len));
+        list.add(s.substring(start, end+1));
 
-        func(idx + len, s, list);
+        func(end+1, s, list);
 
         list.remove(list.size() - 1);
-    }
-}
+        }
+        }
         return;
     }
 
 
    public  boolean isPalin(int i, int j, String s) {
-    // Base case: crossed or met in the middle
+    
     if (i >= j) {
         return true;
     }
