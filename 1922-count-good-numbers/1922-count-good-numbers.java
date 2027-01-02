@@ -9,17 +9,16 @@ class Solution {
     }
 
     public long power(long base, long exp) {
-        long ans = 1;
-
-        while (exp > 0) {
-            if (exp % 2 == 1) {
-                ans = (ans * base) % MOD;
+        long ans=1;
+        while(exp>0){
+            if(exp%2!=0){
+                ans=(ans*base)%MOD;
+                exp=exp-1;
             }
+            base=(base*base)%MOD;
+            exp=exp/2;
 
-            base = (base * base) % MOD;
-            exp = exp / 2;
         }
-
         return ans;
     }
 }
